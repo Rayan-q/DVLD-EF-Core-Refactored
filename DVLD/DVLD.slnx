@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../BusinessL/BusinessL.csproj" />
+  <Project Path="../DataAccessL/DataAccessL.csproj" />
+  <Project Path="DVLD.csproj" />
+</Solution>
